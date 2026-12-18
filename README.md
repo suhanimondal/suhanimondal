@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**suhanimondal/suhanimondal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Suhani Mondal
 
-Here are some ideas to get you started:
+🎓 BBA General Student | 🌱 Aspiring Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍🎓 About Me
+
+- 👋 Name: Suhani Mondal
+- 🎓 Class 10th: 78%
+- 🏫 College: Bhawanipur Global Campus
+- 📚 Currently Studying: BBA General
+- 🌱 Always eager to learn new things and develop new skills.
+- 💡 Interested in business, management, and personal growth.
+
+## 🎯 My Goals
+
+- Improve my business and management skills.
+- Develop leadership and communication skills.
+- Explore new opportunities and experiences.
+- Build a successful career in the corporate world.
+
+## 🛠️ Skills & Interests
+
+- Business Management
+- Communication
+- Teamwork
+- Leadership
+- Problem Solving
+- Time Management
+
+## 📫 Connect With Me
+
+- GitHub: [Suhani Mondal](https://github.com/)
+
+---
+
+⭐ *"Dream big, work hard, and make it happen!"*
